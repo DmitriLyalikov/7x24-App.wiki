@@ -1,9 +1,11 @@
 ## Welcome to the 7x24-App wiki!
 
-#### Developments in Progress (3/8/2022):
+#### Developments in Progress (5/5/2022):
 *  Move Queue Functions to separate component
 -Added Flow_Sense queue and altered queue functions in main, needs to be tested
-*  PID Data UDP server and control temperature setting
+*  AWS-IOT Dashboard Registered and Developed
+
+*  Generate WPA-2 Enterprise Certificates for immediate Wi-Fi connection
 
 *  Tune PID parameters with physical system
 
